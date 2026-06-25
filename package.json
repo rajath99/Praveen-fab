@@ -26,10 +26,5 @@
     "vite": "^8.1.0"
   }
 
-  {
-  "root": "dist",
-  "routes": {
-    "/**": "index.html"
-  }
-}
+
 }
